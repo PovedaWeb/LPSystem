@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LP SYSTEM | Servicio Técnico</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), 
+                        url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+            text-align: center;
+        }
+
+        header {
+            padding: 50px 20px;
+            background: rgba(0, 0, 0, 0.5);
+            border-bottom: 3px solid #00d4ff;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin: 0;
+            color: #00d4ff;
+            text-shadow: 2px 2px 10px #000;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 15px;
+            width: 280px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #00d4ff;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 40px;
+            transition: background 0.3s;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #128c7e;
+        }
+
+        .specialties {
+            font-size: 1.5rem;
+            margin: 30px 0;
+            background: rgba(0, 212, 255, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+        }
+    </style>
+ <head>
+<body>
+
+    <header>
+        <h1>LP SYSTEM</h1>
+        <p style="font-size: 1.5rem;">Expertos en Reparación de Computadores e Impresoras</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="specialties">
+            🛠️ Formateo • Antivirus • Programas Especializados • Mantenimiento
+        </div>
+
+        <div class="services">
+            <div class="card">
+                <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzlrZzlidXJpdm5scnV2cTZvdm9wYXNsaXdqZzhhZG11OHYzMmtjbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/kHU8W94VS329y/giphy.gif" alt="PC Enfermo">
+                <h3>¿Tu PC está fallando?</h3>
+                <p>No sufras más. Eliminamos virus, errores y lentitud de raíz.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1597733336794-12d05021d510?auto=format&fit=crop&w=500&q=60" alt="Reparación PC">
+                <h3>Servicio Técnico</h3>
+                <p>Mantenimiento preventivo y correctivo con los mejores repuestos.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=500&q=60" alt="Impresoras">
+                <h3>Impresoras</h3>
+                <p>Reparación de hardware y software para impresoras de todas las marcas.</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px;">
+            <h2>¡Contáctanos hoy mismo!</h2>
+            <a href="https://wa.me/573132191842?text=Hola,%20necesito%20tu%20ayuda" class="whatsapp-btn" target="_blank">
+                💬 Escríbenos al WhatsApp
+            </a>
+        </div>
+
+    </div>
+
+    <footer style="margin-top: 100px; padding: 20px; font-size: 0.8rem; opacity: 0.6;">
+        &copy; 2024 LP SYSTEM - Calidad y Confianza en Tecnología.
+    </footer>
+
+</body>
+</html>
